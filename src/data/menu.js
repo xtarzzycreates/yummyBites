@@ -1,0 +1,38 @@
+export const menuItems = [
+  {
+    id: 'honey-chicken-bites',
+    name: 'Honey Chicken Bites',
+    description: 'Crispy chicken glazed with sweet honey sauce.',
+    price: 9.5,
+    image: 'https://images.unsplash.com/photo-1562967914-608f82629710?auto=format&fit=crop&w=800&q=85',
+    imageAlt: 'Crispy golden chicken bites',
+    deal: true,
+  },
+  {
+    id: 'classic-burger',
+    name: 'Classic Smash Burger',
+    description: 'Juicy smashed patty, melty cheese, all the fixings.',
+    price: 12,
+    image: 'https://images.unsplash.com/photo-1568901346375-23c9450c58cd?auto=format&fit=crop&w=800&q=85',
+    imageAlt: 'Classic cheeseburger with fresh toppings',
+    deal: true,
+  },
+  {
+    id: 'loaded-fries',
+    name: 'Loaded Golden Fries',
+    description: 'Crispy fries with cheese, herbs, and house sauce.',
+    price: 7.5,
+    image: 'https://images.unsplash.com/photo-1573080496219-bb080dd4f877?auto=format&fit=crop&w=800&q=85',
+    imageAlt: 'Golden french fries',
+    deal: false,
+  },
+  {
+    id: 'strawberry-shake',
+    name: 'Strawberry Shake',
+    description: 'Cool, creamy, and blended with real strawberries.',
+    price: 5.5,
+    image: 'https://images.unsplash.com/photo-1572490122747-3968b75cc699?auto=format&fit=crop&w=800&q=85',
+    imageAlt: 'Creamy strawberry milkshake',
+    deal: false,
+  },
+]

@@ -1,0 +1,37 @@
+:root {
+  font-family: Arial, Helvetica, sans-serif;
+  color: #3b241a;
+  background: #fff3e0;
+  font-synthesis: none;
+  text-rendering: optimizeLegibility;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html,
+body,
+#root {
+  width: 100%;
+  min-height: 100%;
+  margin: 0;
+}
+
+html,
+body {
+  overflow-x: clip;
+  background: #fff3e0;
+}
+
+body {
+  min-width: 0;
+  overflow-y: auto;
+}
+
+button {
+  font: inherit;
+  -webkit-tap-highlight-color: transparent;
+}
